@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TorqueBench - Motorcycle Repair Shop Software for Independent Shops</title>
-<meta name="description" content="TorqueBench is motorcycle repair shop software for independent motorcycle and powersports shops: estimates, work orders, scheduling, service history, parts, and balances. Watch The 101, the narrated shop demo, and join the free 6-8 week pilot.">
+<meta name="description" content="TorqueBench is motorcycle repair shop software for independent motorcycle and powersports shops: estimates, work orders, scheduling, service history, parts, and balances. Request a walkthrough.">
 <link rel="canonical" href="https://gettorquebench.com/">
 <meta name="theme-color" content="#f4efdf">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TorqueBench">
 <meta property="og:title" content="TorqueBench - Motorcycle Repair Shop Software for Independent Shops">
-<meta property="og:description" content="Motorcycle repair shop software built at the front counter: estimates, work orders, scheduling, service history, parts, and balances. Watch The 101, the narrated shop demo.">
+<meta property="og:description" content="Motorcycle repair shop software built at the front counter: estimates, work orders, scheduling, service history, parts, and balances. Request a walkthrough.">
 <meta property="og:url" content="https://gettorquebench.com/">
 <meta property="og:image" content="https://gettorquebench.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TorqueBench - Motorcycle Repair Shop Software for Independent Shops">
-<meta name="twitter:description" content="Motorcycle repair shop software for independent motorcycle and powersports shops. Free 6-8 week pilot.">
+<meta name="twitter:description" content="Motorcycle repair shop software for independent motorcycle and powersports shops. Request a walkthrough.">
 <meta name="twitter:image" content="https://gettorquebench.com/og.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=1">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=1">
@@ -33,7 +33,7 @@
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web",
   "description": "Motorcycle repair shop software for independent motorcycle and powersports shops: estimates, work orders, scheduling, customer and bike service history, parts and labor tracking, and balances.",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free 6-8 week pilot for independent shops" }
+  "offers": { "@type": "Offer", "price": "149.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "149.00", "priceCurrency": "USD", "billingDuration": "P1M" }, "description": "New shops pay $74.50 for the first month, then $149 per month." }
 }
 </script>
 <style>
@@ -66,12 +66,11 @@ nav.main{margin-left:auto;display:flex;flex-wrap:wrap;gap:18px;align-items:cente
 nav.main a{color:var(--ink);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 nav.main a:hover{color:var(--accent-dark);text-decoration:underline}
 .btn{display:inline-block;border:2px solid var(--line);padding:11px 18px;font:700 14px 'IBM Plex Mono',monospace;text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 var(--shadow)}
-.btn.accent{background:var(--accent);color:#fff}
-.btn.accent:hover{background:var(--accent-dark)}
+.btn.accent{background:var(--accent);color:var(--ink)}
+.btn.accent:hover{background:#f67542}
 .btn.plain{background:var(--card);color:var(--ink)}
 .btn.plain:hover{background:#efe9d6}
 .btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--shadow)}
-.chip{display:inline-block;border:2px solid var(--line);background:#efe9d6;padding:4px 10px;font:600 11px 'IBM Plex Mono',monospace;letter-spacing:.12em}
 
 /* Hero */
 .hero{padding:64px 0 48px;border-bottom:3px solid var(--line)}
@@ -104,20 +103,20 @@ section .sub{max-width:44em;margin:0 0 30px}
 .board h3{font-size:22px;text-transform:uppercase;margin:0}
 .board p{margin:0;font-size:14px}
 
-/* Demo */
-.video-frame{border:2px solid var(--line);box-shadow:6px 6px 0 var(--shadow);background:#000}
-.video-frame video{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}
-.video-note{margin-top:14px;font-size:13px}
-
 /* Boundaries */
 .bound .card{border-style:dashed}
-.bound .card h3::before{content:"LOCKED · ";color:var(--accent-dark)}
 
-/* Pilot */
+/* Walkthrough */
 .steps{counter-reset:step;list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .steps li{counter-increment:step;background:var(--card);border:2px solid var(--line);box-shadow:5px 5px 0 var(--shadow);padding:16px 18px 16px 64px;position:relative}
 .steps li::before{content:counter(step,decimal-leading-zero);position:absolute;left:16px;top:16px;font-family:'Barlow Condensed',Arial,sans-serif;font-size:28px;font-weight:700;color:var(--accent)}
-.facts{margin:22px 0 0;font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.walkthrough-layout{display:grid;grid-template-columns:1.15fr 1fr;gap:26px;align-items:start}
+.walkthrough-offer{padding:24px}
+.walkthrough-offer p{margin:0 0 16px}
+.walkthrough-offer p:last-child{margin:12px 0 0}
+.walkthrough-offer .price{font-weight:700;color:var(--ink)}
+.walkthrough-offer .offer-note{font-size:13px;color:var(--muted)}
+@media (max-width:720px){.walkthrough-layout{grid-template-columns:1fr}}
 
 /* FAQ */
 details{background:var(--card);border:2px solid var(--line);box-shadow:4px 4px 0 var(--shadow);margin-bottom:12px;padding:0}
@@ -155,13 +154,54 @@ footer .fine{width:100%;font-size:11px;color:var(--muted);margin-top:14px}
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Is it really free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The 6-8 week pilot costs nothing, we never ask for a card, and there is no obligation to continue. Pilot shops get the software, setup, and data imports free with practical feedback when you can." } },
-    { "@type": "Question", "name": "Do I have to replace my current system?", "acceptedAnswer": { "@type": "Answer", "text": "No. TorqueBench runs alongside whatever you use today - paper, a whiteboard, spreadsheets, or other software. Your current process stays primary for the whole pilot." } },
-    { "@type": "Question", "name": "What happens to my shop's data?", "acceptedAnswer": { "@type": "Answer", "text": "It is your data. We use it only to run your pilot workspace - never sold, never shared, never used to train anything. You can request an export or deletion at any time." } },
-    { "@type": "Question", "name": "Does it take payments or message my customers?", "acceptedAnswer": { "@type": "Answer", "text": "No - deliberately. Payments are log-only, customer reminders are drafts you approve, and supplier ordering stays the way you do it today. There are no automatic customer sends or live supplier orders." } },
-    { "@type": "Question", "name": "What kinds of shops is TorqueBench for?", "acceptedAnswer": { "@type": "Answer", "text": "Independent motorcycle and powersports repair shops: one counter, a few techs, too many bikes to track on a whiteboard. Cruisers, sport, dirt, scooters, ATVs, vintage - the pilot runs on the motorcycle vertical today." } },
-    { "@type": "Question", "name": "What does it cost after the pilot?", "acceptedAnswer": { "@type": "Answer", "text": "Pricing is not set yet. Pilot shops get a first look at pricing with no obligation. The pilot itself costs nothing, ever." } },
-    { "@type": "Question", "name": "Who is building this?", "acceptedAnswer": { "@type": "Answer", "text": "TorqueBench is built in Austin, Texas for independent motorcycle and powersports shops. The pilot exists so the product gets shaped by real counters, not guesses." } }
+    {
+      "@type": "Question",
+      "name": "What does TorqueBench cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "New shops pay $74.50 for the first month, then $149 per month."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a free trial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. New shops join on a paid plan. You can request a walkthrough before you decide whether to sign up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to replace my current system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Keep your current process while you get familiar with TorqueBench."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to my shop's data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your shop owns its data. You can request an export or deletion."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What kinds of shops is TorqueBench for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Independent motorcycle and powersports repair shops."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is building this?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TorqueBench is built in Central Texas for independent motorcycle and powersports shops."
+      }
+    }
   ]
 }
 </script>
@@ -172,11 +212,9 @@ footer .fine{width:100%;font-size:11px;color:var(--muted);margin-top:14px}
 <header class="site">
   <div class="wrap">
     <a class="wordmark" href="/">TORQUE<span>BENCH</span></a>
-    <span class="chip">PRIVATE PILOT</span>
     <nav class="main" aria-label="Main">
       <a href="#product">Product</a>
-      <a href="#demo">Demo</a>
-      <a href="#pilot">Pilot</a>
+      <a href="#walkthrough">Pricing</a>
       <a href="#faq">FAQ</a>
       <a href="/updates/">Updates</a>
       <a class="btn plain" href="https://torquebench.app/">Shop login</a>
@@ -191,10 +229,10 @@ footer .fine{width:100%;font-size:11px;color:var(--muted);margin-top:14px}
     <div>
       <span class="k">Built with independent motorcycle &amp; powersports shops</span>
       <h1>Know where <em>every bike</em> stands.</h1>
-      <p class="lede">TorqueBench is motorcycle repair shop software for independent motorcycle and powersports shops: estimates, work orders, scheduling, customer and bike service history, parts and labor tracking, and balances. Try it alongside your current system during the pilot.</p>
+      <p class="lede">TorqueBench is motorcycle repair shop software for independent motorcycle and powersports shops: estimates, work orders, scheduling, customer and bike service history, parts and labor tracking, and balances.</p>
       <div class="cta-row">
-        <a class="btn accent" href="#demo">Watch The 101</a>
-        <a class="btn plain" href="mailto:hello@gettorquebench.com?subject=TorqueBench%20pilot%20inquiry&amp;body=Shop%20name%3A%0ACity%3A%0AHow%20you%20track%20work%20today%3A%0A">Join the free pilot</a>
+        <a class="btn accent" href="#walkthrough">Request a walkthrough</a>
+        <a class="btn plain" href="#product">See what it does</a>
       </div>
     </div>
     <div class="panel" aria-label="Sample front counter view">
@@ -228,9 +266,9 @@ footer .fine{width:100%;font-size:11px;color:var(--muted);margin-top:14px}
 
 <section id="product">
   <div class="wrap">
-    <span class="k">In the pilot today</span>
+    <span class="k">Shop tools</span>
     <h2>What TorqueBench does right now</h2>
-    <p class="sub">These are the tools available in the private pilot.</p>
+    <p class="sub">Follow each job from the first estimate to pickup, with parts, labor, and service history on the ticket.</p>
     <div class="cards">
       <div class="card"><span class="k">Front counter</span><h3>The floor at a glance</h3><p>Open jobs, bikes waiting on parts, bikes ready for pickup, and open balances - one screen, current, visible to the whole counter.</p></div>
       <div class="card"><span class="k">Work orders</span><h3>Estimate to ticket</h3><p>Build the estimate, turn it into a work order, track labor and parts line items, and move the job through clear statuses.</p></div>
@@ -242,47 +280,36 @@ footer .fine{width:100%;font-size:11px;color:var(--muted);margin-top:14px}
   </div>
 </section>
 
-<section id="demo">
-  <div class="wrap">
-    <span class="k">See it work</span>
-    <h2>The 101</h2>
-    <p class="sub">A narrated walkthrough of the real product - front counter, work orders, diary, parts, and customers - running on fictional demo shop data.</p>
-    <div class="video-frame">
-      <video controls preload="none" poster="/demo-poster.jpg?v=fa9f765" title="The 101 - TorqueBench narrated shop demo">
-        <source src="/1-demo.mp4" type="video/mp4">
-        Your browser can't play this video. <a href="/1-demo.mp4">Open the demo video directly</a>.
-      </video>
-    </div>
-    <p class="video-note">Trouble playing? <a href="/1-demo.mp4">Open the demo video directly</a>.</p>
-  </div>
-</section>
-
 <section id="boundaries" class="bound">
   <div class="wrap">
     <span class="k">On purpose</span>
-    <h2>Not included in the pilot</h2>
-    <p class="sub">Payments are records only. Customer messages are drafts. Supplier ordering stays outside TorqueBench.</p>
+    <h2>What TorqueBench doesn't do yet</h2>
     <div class="cards">
-      <div class="card"><h3>Payments: log-only</h3><p>TorqueBench records balances and payments you take in the shop. It does not charge cards, take online payments, or touch your money.</p></div>
-      <div class="card"><h3>Customer messaging: draft-only</h3><p>Pickup and status reminders are prepared as drafts for your review. Nothing messages your customers by itself.</p></div>
-      <div class="card"><h3>Supplier ordering</h3><p>Search the catalog and stage draft purchase orders. TorqueBench does not place supplier orders.</p></div>
+      <div class="card"><h3>Counter payments</h3><p>Recording a payment on a ticket updates the balance. That entry by itself does not charge a card.</p></div>
+      <div class="card"><h3>Customer updates</h3><p>Moving a ticket to a new status does not automatically message the customer.</p></div>
+      <div class="card"><h3>Supplier orders</h3><p>You can prepare draft purchase orders. Place the order with your supplier outside TorqueBench.</p></div>
     </div>
   </div>
 </section>
 
-<section id="pilot">
+<section id="walkthrough">
   <div class="wrap">
-    <span class="k">Free 6-8 week pilot</span>
-    <h2>Run it alongside what you do today</h2>
-    <p class="sub">No rip-and-replace. Your current system - paper, spreadsheets, or other software - stays primary for the whole pilot.</p>
-    <ol class="steps">
-      <li><strong>Tell us about your shop.</strong> One email: your shop, your city, and how you track work today. That's the whole application.</li>
-      <li><strong>We set it up for you.</strong> We set up your workspace and review your exports with you. What can be imported depends on the records available; missing bike or job details may need to be added.</li>
-      <li><strong>Use it in parallel for 6-8 weeks.</strong> Run the front counter on TorqueBench next to your current process. Break it. Compare it.</li>
-      <li><strong>Share practical feedback when you can.</strong> A short note on what worked, what broke, or what was missing. There is no fixed weekly obligation.</li>
-    </ol>
-    <p class="facts">No cost &middot; No card &middot; No obligation &middot; We handle setup &amp; imports &middot; Practical feedback</p>
-    <div class="panel" style="margin-top:24px"><h3>Plain pilot terms</h3><p>The 6-8 week pilot is free, with no card, no automatic paid subscription, and no obligation to buy afterward. Keep your current system primary. This is beta software and may have bugs, downtime, or missing features; there are no uptime guarantees or warranties.</p><p>Your shop owns its data. Request an export or deletion at any time. Either side can end the pilot with notice, without a fee or penalty. TorqueBench will not identify your shop in marketing or use your quotes without permission. You get a first look at pricing at the end, with no obligation.</p></div>
+    <span class="k">Walkthrough &amp; pricing</span>
+    <h2>See how TorqueBench fits your shop</h2>
+    <div class="walkthrough-layout">
+      <div class="panel walkthrough-offer">
+        <p>TorqueBench puts estimates, work orders, parts and labor, and bike service history in one place. Tell us what you work on and how you track jobs today. We'll walk you through a ticket using demo data so you can see how it fits before you decide.</p>
+        <p class="price">First month half off for new shops: $74.50, then $149 per month.</p>
+        <p>If you sign up, we'll talk through setup and which records can be imported. You can keep using your current process while you get familiar with TorqueBench.</p>
+        <a class="btn accent" href="mailto:hello@gettorquebench.com?subject=TorqueBench%20walkthrough%20request&amp;body=Shop%20name%3A%0ACity%3A%0AHow%20you%20track%20work%20today%3A%0A">Request a walkthrough</a>
+        <p class="offer-note">A walkthrough doesn't start a subscription.</p>
+      </div>
+      <ol class="steps" aria-label="How it works">
+        <li><strong>Tell us about your shop.</strong> Share what you work on and how you track your jobs today.</li>
+        <li><strong>Walk through a ticket.</strong> See an example job in TorqueBench using demo data.</li>
+        <li><strong>Decide if it fits.</strong> If you sign up, we'll talk through setup and imports.</li>
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -299,43 +326,39 @@ footer .fine{width:100%;font-size:11px;color:var(--muted);margin-top:14px}
     <span class="k">Fair questions</span>
     <h2>FAQ</h2>
     <details>
-      <summary>Is it really free?</summary>
-      <div class="a">Yes. The 6-8 week pilot costs nothing, we never ask for a card, and there's no obligation to continue. Pilot shops get the software, setup, and data imports free with practical feedback when you can.</div>
+      <summary>What does TorqueBench cost?</summary>
+      <div class="a">New shops pay $74.50 for the first month, then $149 per month.</div>
+    </details>
+    <details>
+      <summary>Is there a free trial?</summary>
+      <div class="a">No. New shops join on a paid plan. You can request a walkthrough before you decide whether to sign up.</div>
     </details>
     <details>
       <summary>Do I have to replace my current system?</summary>
-      <div class="a">No. TorqueBench runs alongside whatever you use today - paper, a whiteboard, spreadsheets, or other software. Your current process stays primary for the whole pilot.</div>
+      <div class="a">No. Keep your current process while you get familiar with TorqueBench.</div>
     </details>
     <details>
       <summary>What happens to my shop's data?</summary>
-      <div class="a">It's your data. We use it only to run your pilot workspace - never sold, never shared, never used to train anything. You can request an export or deletion at any time.</div>
-    </details>
-    <details>
-      <summary>Does it take payments or message my customers?</summary>
-      <div class="a">No - deliberately. Payments are log-only (you record what you took, nothing is charged), customer reminders are drafts you approve, and supplier ordering stays the way you do it today. There are no automatic customer sends or live supplier orders.</div>
+      <div class="a">Your shop owns its data. You can request an export or deletion.</div>
     </details>
     <details>
       <summary>What kinds of shops is TorqueBench for?</summary>
-      <div class="a">Independent motorcycle and powersports repair shops: one counter, a few techs, too many bikes to track on a whiteboard. Cruisers, sport, dirt, scooters, ATVs, vintage - the pilot runs on the motorcycle vertical today.</div>
-    </details>
-    <details>
-      <summary>What does it cost after the pilot?</summary>
-      <div class="a">Pricing is not set yet. Pilot shops get a first look at pricing with no obligation. The pilot itself costs nothing, ever.</div>
+      <div class="a">Independent motorcycle and powersports repair shops.</div>
     </details>
     <details>
       <summary>Who is building this?</summary>
-      <div class="a">TorqueBench is built in Austin, Texas for independent motorcycle and powersports shops. The pilot exists so the product gets shaped by real counters, not guesses.</div>
+      <div class="a">TorqueBench is built in Central Texas for independent motorcycle and powersports shops.</div>
     </details>
   </div>
 </section>
 
 <div class="final">
   <div class="wrap">
-    <span class="k">A few shops at a time</span>
-    <h2>Put your counter on TorqueBench</h2>
-    <p>We're onboarding a small number of independent shops for the next pilot group. One email gets you on the list.</p>
-    <a class="btn accent" href="mailto:hello@gettorquebench.com?subject=TorqueBench%20pilot%20inquiry&amp;body=Shop%20name%3A%0ACity%3A%0AHow%20you%20track%20work%20today%3A%0A">Email hello@gettorquebench.com</a>
-    <p class="privacy">No form, no newsletter, no tracking pixels. Your email goes straight to the pilot team and we only use it to reply to you.</p>
+    <span class="k">Talk shop</span>
+    <h2>See it at the counter</h2>
+    <p>Tell us how your shop tracks work today. We'll show you how a ticket moves through TorqueBench.</p>
+    <a class="btn accent" href="mailto:hello@gettorquebench.com?subject=TorqueBench%20walkthrough%20request&amp;body=Shop%20name%3A%0ACity%3A%0AHow%20you%20track%20work%20today%3A%0A">Request a walkthrough</a>
+    <p class="privacy">Your email goes to TorqueBench so we can reply.</p>
   </div>
 </div>
 
@@ -348,9 +371,9 @@ footer .fine{width:100%;font-size:11px;color:var(--muted);margin-top:14px}
       <a href="mailto:hello@gettorquebench.com">hello@gettorquebench.com</a> ·
       <a href="https://torquebench.app/">Shop login</a> ·
       <a href="/updates/">Updates</a> ·
-      <a href="#demo">Demo</a>
+      <a href="#walkthrough">Pricing</a>
     </nav>
-    <p class="fine">TorqueBench is in private pilot. Product screens and figures shown are fictional demo data from a sample shop. Motorcycle repair shop software built in Austin, TX. © 2026 TorqueBench.</p>
+    <p class="fine">Product screens and figures shown are fictional demo data from a sample shop. Motorcycle repair shop software built in Austin, TX. © 2026 TorqueBench.</p>
   </div>
 </footer>
 

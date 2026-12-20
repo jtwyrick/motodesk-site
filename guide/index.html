@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User guide - TorqueBench</title>
+<meta name="description" content="How to use TorqueBench at the counter and in the shop, from the first ticket to pickup. Find steps for estimates, approvals, parts, payments and QuickBooks Online.">
+<link rel="canonical" href="https://gettorquebench.com/guide/">
+<meta name="theme-color" content="#f4efdf">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=1">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600;700&amp;display=swap">
+<style>
+:root{--paper:#f4efdf;--card:#fffdf5;--ink:#111;--muted:#5f5a4e;--accent:#ef5b24;--accent-dark:#b84215;--shadow:#aaa28f;--line:#111}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-size:16px;line-height:1.6}
+h1,h2,h3{font-family:'Barlow Condensed',Arial,sans-serif;letter-spacing:.04em;line-height:1.05;margin:0}
+a{color:var(--accent-dark)}
+a:focus-visible{outline:3px solid var(--accent-dark);outline-offset:2px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:50}
+.skip:focus{left:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.k{font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+header.site{border-bottom:3px solid var(--line);background:var(--card)}
+header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding-top:14px;padding-bottom:14px}
+.wordmark{font-family:'Barlow Condensed',Arial,sans-serif;font-size:30px;font-weight:700;letter-spacing:.06em;text-decoration:none;color:var(--ink)}
+.wordmark span{color:var(--accent)}
+nav.main{margin-left:auto;display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+nav.main a{color:var(--ink);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+nav.main a:hover{color:var(--accent-dark);text-decoration:underline}
+.btn{display:inline-block;border:2px solid var(--line);padding:11px 18px;font:700 14px 'IBM Plex Mono',monospace;text-decoration:none;box-shadow:4px 4px 0 var(--shadow)}
+.btn.plain{background:var(--card);color:var(--ink)}
+main{padding:48px 0 56px;border-bottom:3px solid var(--line)}
+main h1{font-size:clamp(40px,6vw,72px);font-weight:700;text-transform:uppercase;margin:6px 0 10px}
+footer.site{padding:28px 0 40px}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+footer.site a{color:var(--ink)}
+nav.main a[aria-current="page"]{color:var(--accent-dark);text-decoration:underline;text-underline-offset:.28em}
+main .sub{max-width:50ch;margin:0 0 12px}
+.version{margin:0 0 28px;color:var(--muted);font-size:12px}
+.toc{background:var(--card);border:2px solid var(--line);box-shadow:5px 5px 0 var(--shadow);padding:20px 24px;margin:0 0 44px}
+.toc h2,.chapter h2{font-size:clamp(28px,4vw,40px);text-transform:uppercase}
+.toc ul{padding:0;margin:12px 0 0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.toc a{display:flex;align-items:center;min-height:44px;padding:7px 0;text-underline-offset:.18em;font-size:14px}
+.toc li{border-bottom:1px solid #d6cdb8}
+.guide-body{max-width:77ch;margin-inline:auto;overflow-wrap:anywhere}
+.chapter{padding:26px 0;border-top:2px solid var(--line);scroll-margin-top:20px}
+.chapter>p,.chapter>ul,.chapter>ol{margin-block:16px}
+.chapter>ul,.chapter>ol{padding-inline-start:1.55em}
+.chapter li+li{margin-block-start:9px}
+.chapter .back{display:inline-flex;min-height:44px;align-items:center;font-size:13px;text-underline-offset:.18em}
+.chapter:target h2{border-inline-start:4px solid var(--accent);padding-inline-start:12px}
+figure{margin:22px 0 14px;max-width:100%}
+figure img{display:block;max-width:100%;height:auto;border:1px solid #827c70}
+figcaption,.sample-note{color:var(--muted);font-size:13px;margin-top:8px}
+@media(max-width:860px){nav.main{margin-left:0;width:100%;justify-content:flex-start}nav.main .btn{width:auto}main{padding:36px 0 40px}}
+@media(max-width:520px){.toc{padding:16px 17px;margin-bottom:32px}.toc ul{grid-template-columns:1fr}.chapter{padding:20px 0}nav.main{gap:8px 14px}nav.main a{padding-block:6px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="wordmark" href="/">TORQUE<span>BENCH</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="/#product">Product</a>
+      <a href="/#walkthrough">Pricing</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/guide/" aria-current="page">User guide</a>
+      <a href="/updates/">Updates</a>
+      <a class="btn plain" href="https://torquebench.app/">Shop login</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <div class="wrap">
+    <span class="k">For shop owners and techs</span>
+    <h1>TorqueBench user guide</h1>
+    <p class="sub">Start with the job in front of you, whether you're writing your first estimate or handing back the keys.</p>
+    <p class="version">Guide v1.3 · App build fc316f88 · <time datetime="2026-12-19">December 19, 2026</time></p>
+    <div class="guide-body">
+      <nav class="toc" id="contents" aria-labelledby="contents-title" tabindex="-1">
+        <h2 id="contents-title">Find your task</h2>
+        <ul>
+          <li><a href="#first-day">Set up for your first day</a></li>
+          <li><a href="#counter">Start at the counter</a></li>
+          <li><a href="#open-ticket">Open a ticket for a bike</a></li>
+          <li><a href="#find">Find a ticket, customer, or bike</a></li>
+          <li><a href="#estimate">Build and print an estimate</a></li>
+          <li><a href="#approval">Record an approval or decline</a></li>
+          <li><a href="#bench">Assign the work and log your time</a></li>
+          <li><a href="#updates">Keep customers in the loop</a></li>
+          <li><a href="#payment">Log a payment and close the ticket</a></li>
+          <li><a href="#diary">Schedule an appointment</a></li>
+          <li><a href="#parts">Receive parts and draft an order</a></li>
+          <li><a href="#customers">Manage customers and bikes</a></li>
+          <li><a href="#admin">Set up the shop and invite the team</a></li>
+          <li><a href="#reports">Check the numbers and export a copy</a></li>
+          <li><a href="#quickbooks">Set up QuickBooks Online when you&#x27;re ready</a></li>
+          <li><a href="#help">Get help</a></li>
+        </ul>
+      </nav>
+<section class="chapter" id="first-day" aria-labelledby="first-day-title" tabindex="-1">
+  <h2 id="first-day-title">Set up for your first day</h2>
+  <ol>
+    <li>Open <strong>Admin</strong>. Set your shop time zone, the days you're open, and the bays you work in. Check the labor rate and tax defaults before writing the first estimate.</li>
+    <li>Add your shop name and contact details under <strong>Branding</strong>, then invite your team. Give each person their own login. If you have an old customer or parts list, use <strong>Import from CSV</strong> and check the preview before saving anything.</li>
+    <li>Decide how you'll take payments and share paperwork. You can start with an outside terminal and printed or saved PDFs. If you're setting up customer emails or QuickBooks, read those sections first. You don't need a live connection to learn the counter workflow.</li>
+    <li>On your first real job, open the ticket, check the estimate against what the customer asked for, and record their answer before starting work.</li>
+  </ol>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="counter" aria-labelledby="counter-title" tabindex="-1">
+  <h2 id="counter-title">Start at the counter</h2>
+  <p>Open <strong>Counter</strong> when you take over the desk. Choose a count to see the list of open jobs, jobs <strong>Waiting Parts</strong>, or bikes ready for pickup. Choose a ticket number to go straight to the job. On a computer the menu runs down the side; on your phone it's across the top. If a control in this guide doesn't appear for your role, ask the person who manages the shop account. Techs can still open their assigned work and log time without seeing the counter's money controls.</p>
+  <p>Use <strong>Counter notes</strong> for reminders like calling a customer about tires. Under <strong>Who sees it</strong>, choose <strong>Whole shop</strong> if the next shift needs it, or <strong>Just me</strong> if it's for you. Add a due date or customer if it helps, then choose <strong>Save note</strong>. Mark it <strong>Done</strong> when it's handled. Put repair details on the ticket instead.</p>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="open-ticket" aria-labelledby="open-ticket-title" tabindex="-1">
+  <h2 id="open-ticket-title">Open a ticket for a bike</h2>
+  <ol>
+    <li>Choose <strong>Counter &gt; + New Ticket</strong>. Start with <strong>Customer or bike</strong>, even if you're pretty sure the customer is new. If the app warns about a possible duplicate, check the details and choose <strong>Use this customer</strong> if it's the same person. Use <strong>+ New</strong> for a genuinely new record.</li>
+    <li>Pick the bike. If one bike is filled in for you, check it's the right one before you continue. For a new bike, leave the selector at <strong>none / new</strong> and enter what you know. Read <strong>Mileage in</strong> off the dash if the bike is there. If you edit the search after picking a customer, choose the customer again before saving.</li>
+    <li>Write what the customer wants checked in <strong>Customer complaint / requested work</strong>. Use <strong>More details</strong> for fields such as <strong>Assigned to</strong>, bay, VIN, plate, or the <strong>Approved cap</strong>. The cap is the most the customer has said you can spend.</li>
+    <li>Choose <strong>Open Ticket</strong>. Come back to the same ticket for the estimate, the repair and pickup.</li>
+  </ol>
+  <figure>
+    <img src="new-ticket-phone.jpg" alt="The Customer or bike search and its options at the top of the new ticket form." width="389" height="419" loading="lazy">
+    <figcaption>On a phone, start with Customer or bike before you open the ticket.</figcaption>
+  </figure>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="find" aria-labelledby="find-title" tabindex="-1">
+  <h2 id="find-title">Find a ticket, customer, or bike</h2>
+  <ul>
+    <li><strong>Tickets &gt; Find ticket:</strong> Search by ticket number, name, phone, full plate or full VIN. Use <strong>VIN Last 6</strong> for exactly the last six characters. Ticket search doesn't look up email. An exact ticket number opens the ticket directly, even if it's closed. For a name, phone, plate or VIN search, <strong>All open</strong> searches current work. Switch to <strong>Closed</strong> first to search closed, voided or declined tickets.</li>
+    <li><strong>Customers</strong> and <strong>New Ticket &gt; Customer or bike:</strong> Use normal search for a name, phone, full email, full plate or full VIN. A full previous phone number or email can find the kept customer record; a partial old email won't. For the beginning of a current email, choose <strong>Email Prefix</strong> and enter at least four characters. Look for <strong>Matched on previous contact info</strong> when an older detail finds a customer. Use <strong>VIN Last 6</strong> for a partial VIN. If two bikes share those six characters, the picker shows both with their owner and year, make and model. Nothing is selected for you.</li>
+  </ul>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="estimate" aria-labelledby="estimate-title" tabindex="-1">
+  <h2 id="estimate-title">Build and print an estimate</h2>
+  <p>A part you pick from stock is set aside for the ticket as soon as you add it, even on an estimate. A line you type without linking it to stock won't change the shelf count. You can add a part that's out of stock; <strong>Out of stock</strong> is a warning, not a block. Check the shelf and your supplier before you promise when the bike will be ready.</p>
+  <ol>
+    <li>Choose <strong>Add line</strong>. Pick labor, part, outside work (<strong>Sublet</strong>) or fee. Enter the hours or quantity, then check the price. When using a stocked part, search its part number and choose the match. You can save a new inventory part with zero on hand, or save a fee for reuse.</li>
+    <li>Check which lines are taxable. Use a line discount if you're changing one charge, or <strong>Invoice discount</strong> for the whole ticket. Check the total against what the customer has authorized.</li>
+    <li>Choose <strong>Print estimate</strong>. Hand over a paper copy or choose <strong>Save as PDF</strong> in the browser's print window and send it yourself.</li>
+  </ol>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="approval" aria-labelledby="approval-title" tabindex="-1">
+  <h2 id="approval-title">Record an approval or decline</h2>
+  <ol>
+    <li>When the customer answers by phone or in person, open the ticket and scroll to <strong>Estimate Decision</strong>. If you don't see the form, ask someone with access to record the answer. <strong>Review estimate</strong> at the top opens the estimate to read or print; it doesn't record an answer.</li>
+    <li>In <strong>Decision</strong>, choose <strong>Approved</strong> or <strong>Declined</strong>. Under <strong>How they answered</strong>, choose <strong>Phone</strong> or <strong>In person</strong>. Enter <strong>Who gave the answer</strong>, add a note if useful, then choose <strong>Record Decision</strong>. Check <strong>Estimate Approval Record</strong> for the answer, date and amount.</li>
+    <li>If the customer declines the whole unpaid estimate, the ticket stays on file, nothing is due and reserved parts are released. Recording a decline doesn't return money. If the customer later wants a fresh estimate, use <strong>Reopen declined estimate</strong>. It returns the ticket to <strong>Estimate</strong> and sets linked parts aside again. If the customer is declining a change to work they approved earlier, read the hold on the ticket before moving on.</li>
+  </ol>
+  <p><strong>If your shop has estimate links:</strong> Look for <strong>Get Customer Link</strong> on an estimate with an active line or on a ticket waiting for fresh approval. Share the link through your usual contact method. The customer can answer without signing in. A regular approved ticket won't show the approval link. On an estimate with a job line, eligible shops can also use <strong>Email estimate</strong> to review and send the PDF with its approval link. If neither control is there, print the estimate or send the PDF yourself and record the answer on the ticket.</p>
+  <p><strong>If the work or price changes after approval:</strong> Open <strong>Record estimate re-approval</strong> on the ticket and get a fresh answer. Don't reuse an old approval link. You can still edit labor while a revised estimate is held; putting the old work and price back doesn't clear the hold. The ticket tells you which actions have stopped. Don't start or clock new work, invoice, log a payment, or close while the hold blocks it.</p>
+  <figure>
+    <img src="estimate-decision.jpg" alt="Estimate decision form with Approved, In person, and the Record Decision button." width="882" height="312" loading="lazy">
+    <figcaption>Choose the answer, then use Record Decision. Review Estimate does not save an answer.</figcaption>
+  </figure>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="bench" aria-labelledby="bench-title" tabindex="-1">
+  <h2 id="bench-title">Assign the work and log your time</h2>
+  <p>If you're assigning jobs, use <strong>Add tech</strong>. The counter can use <strong>Start Work</strong> after approval and <strong>Waiting Parts</strong> when a job has to stop for a part. Once the work is done, choose <strong>Mark ready for pickup</strong> so the counter knows the bike can go home.</p>
+  <p>Open your assigned ticket to log time. An <strong>Updated</strong> marker means someone changed the ticket since you last saw it. Choose <strong>Clock In</strong> when you start and <strong>Clock Out</strong> when you stop, or <strong>Log time manually</strong> if you missed the clock. Compare your time with the estimate under <strong>Actual labor</strong>.</p>
+  <p>Use <strong>Tech notes (internal)</strong> for what you found or what the next tech should know. They don't go on the customer's paperwork. Put intake or damage pictures under <strong>Photos</strong>; put text the customer should see on paper in <strong>Customer note (on invoice)</strong>.</p>
+  <p><strong>If you need to void a ticket:</strong> Look for <strong>Void</strong> under <strong>Or move to</strong> on an open ticket. Check the ticket number and read the confirmation before choosing <strong>Void ticket</strong>. It stays in <strong>Tickets &gt; Closed</strong>, releases any reserved parts, and doesn't return money. If <strong>Void</strong> is unavailable or the ticket has a payment or applied credit, stop and check with the owner rather than trying to clear the balance to make the button appear.</p>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="updates" aria-labelledby="updates-title" tabindex="-1">
+  <h2 id="updates-title">Keep customers in the loop</h2>
+  <p>Open <strong>Customer updates</strong> on the ticket. For <strong>Estimate ready</strong>, <strong>Work underway</strong>, <strong>Waiting on parts</strong> or <strong>Ready for pickup</strong>, choose <strong>Copy</strong> and paste the draft wherever you already talk to the customer. Read it over before you send it. On a phone, you may need to open the section first.</p>
+  <p><strong>If document email is set up:</strong> Use <strong>Email estimate</strong> on an eligible estimate or <strong>Email invoice</strong> on a <strong>Ready</strong> or <strong>Closed</strong> ticket when it appears. Both need a job line that hasn't been voided. Check the recipient and paperwork in the preview before sending. The shop needs a saved customer email, a shop reply-to address and permission to email that customer. If <strong>Customer emails</strong> appears in <strong>Admin</strong>, the person who manages the shop account can check its settings. If email is missing or can't be sent, print or save the PDF and use your normal contact method. An estimate link is for that estimate, not a customer account or portal.</p>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="payment" aria-labelledby="payment-title" tabindex="-1">
+  <h2 id="payment-title">Log a payment and close the ticket</h2>
+  <ol>
+    <li>Open the <strong>Ready</strong> ticket and check <strong>Balance due</strong>. If card payments aren't set up in TorqueBench, take the money on your outside terminal or take cash or check first. Connected card processing is separate and isn't covered here. Check what has already posted before you log a payment so it isn't counted twice.</li>
+    <li>For money already collected, choose <strong>Log payment</strong>, then the method and amount. For a card you ran on an outside terminal, choose the external-terminal card method. Add the receipt reference if useful, then choose <strong>Log counter payment</strong>. This records the money on the ticket; it doesn't charge the card or move funds. If the customer only pays part, enter just what you took. The counter payment form isn't available for deposits before the job is ready.</li>
+    <li>Recheck the balance and status. Full payment on a <strong>Ready</strong> ticket normally closes it. To close a <strong>Ready</strong> job without collecting the balance, choose <strong>Closed</strong> under <strong>Or move to</strong>. The balance is still owed. You can log a later payment on that same closed ticket. Find closed, voided or declined tickets under <strong>Tickets &gt; Closed</strong>; a void or decline isn't a paid invoice.</li>
+    <li>As the customer takes the bike, save <strong>Mileage out</strong> in <strong>Return to customer</strong>. It records the return; it doesn't close the ticket or log money. Give them a copy with <strong>Print invoice</strong>, or use <strong>Email invoice</strong> when available.</li>
+  </ol>
+  <p><strong>If you take deposits before pickup:</strong> The steps above don't cover taking a deposit before the ticket reaches <strong>Ready</strong>. Before taking that money, agree with whoever keeps the books on how the shop will give the customer a receipt and record the deposit. If you already took it, keep the receipt and check how it was recorded before entering anything again.</p>
+  <p><strong>If a payment was logged wrong:</strong> If you see <strong>Void this payment</strong>, use it to correct the log and enter the reason. It doesn't undo the actual charge. On a <strong>Closed</strong> ticket, look for <strong>Credits &amp; refunds</strong>. <strong>Issue a credit</strong> puts a credit on the record. <strong>Record a refund</strong>, when shown, records money that was returned. For a card you ran outside TorqueBench, return the money through that terminal and record it once. If a payment already reached QuickBooks, check it there too; a change here isn't proof that the books or the bank changed.</p>
+  <figure>
+    <img src="log-payment.jpg" alt="The payment form showing a cash payment and a sample balance due." width="403" height="252" loading="lazy">
+    <figcaption>Log counter payment only after you have the money.</figcaption>
+  </figure>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="diary" aria-labelledby="diary-title" tabindex="-1">
+  <h2 id="diary-title">Schedule an appointment</h2>
+  <p><strong>Diary</strong> is the shop's weekly appointment schedule. Choose <strong>+ Appointment</strong>, set the time and duration and pick a bay if you know it. Link the appointment to the customer, bike or ticket when available. If your day isn't offered, check <strong>Diary week</strong> and <strong>Shop time zone</strong> under <strong>Admin &gt; Shop settings</strong>, or ask whoever handles those settings. The bay belongs to the appointment; it isn't a separate column in the week view.</p>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="parts" aria-labelledby="parts-title" tabindex="-1">
+  <h2 id="parts-title">Receive parts and draft an order</h2>
+  <ul>
+    <li><strong>Check the shelf.</strong> In <strong>Parts &gt; Shop inventory</strong>, look up a part by number or description. <strong>Supplier catalog search (not your stock)</strong> is separate. A catalog result doesn't say it's in your shop or in stock at the supplier.</li>
+    <li><strong>Put away a delivery.</strong> Choose <strong>+RCV</strong> to add stock you received. Use <strong>Set</strong> to replace the count after checking the shelf, or <strong>Edit</strong> to change the description, cost or price without changing the count. Use <strong>Add part</strong> for a new item.</li>
+    <li><strong>Make an order draft.</strong> Use <strong>Draft POs &gt; Draft purchase orders</strong>. Add the items and choose <strong>Save PO Draft</strong>. If the page says <strong>Live submission locked</strong>, export the draft using <strong>CSV</strong> and place the order with the supplier yourself. A draft or CSV isn't an order, and receiving stock is a separate step.</li>
+  </ul>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="customers" aria-labelledby="customers-title" tabindex="-1">
+  <h2 id="customers-title">Manage customers and bikes</h2>
+  <p>Open <strong>Customers</strong> to add a record or edit the contact details. Check the phone or email before you send paperwork. Keep each bike under its owner so you can find the right service history next time.</p>
+  <p>If a bike should no longer show up for new work, choose <strong>Edit</strong> next to it under <strong>Bikes</strong>, then <strong>Archive bike</strong>. Its old tickets stay on file. For customers, <strong>Archive</strong> hides the customer without removing the ticket history. Use <strong>Show archived</strong> to find a regular archived record, then choose <strong>Unarchive</strong> to use it again. A record marked <strong>Merged</strong> is an old record kept for history; use the kept customer for new work. Combining duplicate customer records is outside this guide; check with support if more than one record already exists.</p>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="admin" aria-labelledby="admin-title" tabindex="-1">
+  <h2 id="admin-title">Set up the shop and invite the team</h2>
+  <p><strong>Admin</strong> is one long <strong>Shop Admin</strong> page. Use the links across the top to jump to <strong>Team</strong>, <strong>Settings</strong>, <strong>Branding</strong> and other sections.</p>
+  <ul>
+    <li><strong>Settings:</strong> Check <strong>Shop time zone</strong>, <strong>Diary week</strong>, bays, labor rate and taxes. The outside terminal label can say Square, Stripe, Clover, Other or None. That label doesn't connect a provider or charge anything.</li>
+    <li><strong>Branding:</strong> Add the shop name, phone, address and logo. <strong>Quote footer</strong> and <strong>Invoice footer</strong> can be different. A blank one uses <strong>Shared text</strong>. Where available, <strong>Customer emails</strong> holds the shop reply-to address and the switch for sending email from a ticket.</li>
+    <li><strong>Team:</strong> In <strong>Team &amp; roles</strong>, choose a role and <strong>Send invite</strong>. The invite is single-use and expires after seven days. Owners manage shop access and settings, managers handle daily work, techs work on assigned tickets and the Parts role handles stock and order drafts. Keep at least one active owner. Use <strong>Forgot your password?</strong> on the sign-in page, or <strong>password</strong> and <strong>two-step</strong> in the header once signed in.</li>
+    <li><strong>Import:</strong> Choose <strong>Import from CSV</strong>. Pick <strong>Customers</strong>, <strong>Vehicles</strong>, <strong>Parts</strong> or <strong>Stock counts</strong>. Check the preview and fix rows that need review before confirming. Stock counts fill in starting quantities for matching parts at zero; they don't overwrite counts you're already using.</li>
+  </ul>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="reports" aria-labelledby="reports-title" tabindex="-1">
+  <h2 id="reports-title">Check the numbers and export a copy</h2>
+  <p>Open <strong>Reports</strong>. Use <strong>Revenue report (sales register)</strong> for closed sales, <strong>Open balances (A/R)</strong> for what customers still owe, <strong>Credits and refunds</strong> for those records, <strong>Sales tax report</strong> for a period, and <strong>Inventory valuation</strong> for the value of stock at its saved cost. On the tax report, set <strong>Period from</strong> and <strong>Period to</strong>, then choose <strong>Run</strong>. A posted sale, a logged payment and a bank deposit are different events. The tax report helps you check figures; it isn't the return itself.</p>
+  <p>For spreadsheets, choose <strong>Accounting exports (CSV)</strong> under <strong>Operations</strong> in <strong>Admin</strong>. If you sync to QuickBooks, check before importing the same sales again. For a full shop data export, contact support through <strong>help</strong>.</p>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="quickbooks" aria-labelledby="quickbooks-title" tabindex="-1">
+  <h2 id="quickbooks-title">Set up QuickBooks Online when you&#x27;re ready</h2>
+  <p><strong>If you don't use QuickBooks Online or don't see the option,</strong> skip this. The ticket and the payment log work without it. Ask support if you expected to see it.</p>
+  <p><strong>Before you connect</strong>, check these three things with whoever handles your books:</p>
+  <ul>
+    <li><strong>One QuickBooks record per customer.</strong> If the same person is listed twice, work out which record to use before matching customers in TorqueBench.</li>
+    <li><strong>One way to send each sale.</strong> Check that another connection, such as Square's QuickBooks app, isn't sending the same sales. Decide which system sends those sales before you switch syncing on.</li>
+    <li><strong>Tax settings that match your shop.</strong> Compare both apps with what your shop actually charges, including which lines are taxable. Fix the settings that are wrong before you sync; don't change a sent invoice just to make a mismatch go away.</li>
+  </ul>
+  <ol>
+    <li>As the owner, choose <strong>Admin &gt; Open QuickBooks</strong>. If the page says <strong>QuickBooks production (live company)</strong>, don't use it for practice. Wait until you're ready to connect the intended company. Check the company name with whoever does the books.</li>
+    <li>Choose <strong>Connect QuickBooks</strong>, then <strong>Check company settings</strong>. This checks settings without writing to QuickBooks. If <strong>Match customers</strong> is offered, match existing records before choosing <strong>Turn on syncing</strong>. Turning it on lets TorqueBench create real records in the selected company. The first invoice and payment may wait for your approval, but that hold doesn't protect against duplicate customers.</li>
+    <li>If a first entry is waiting for approval in <strong>Sync activity</strong>, open <strong>Company settings check</strong> and look for <strong>Approve a held first invoice, payment or transfer</strong>. The button says <strong>Permit attended first invoice create</strong> or <strong>Permit attended first payment create</strong>. Use it only if you're ready to create that held entry in the right company.</li>
+  </ol>
+  <p><strong>Once syncing is on:</strong></p>
+  <ul>
+    <li><strong>In TorqueBench:</strong> Eligible closed invoices and recorded payments can sync in the background from TorqueBench to QuickBooks, not the reverse. <strong>Queue closed tickets</strong> and <strong>Run sync now</strong> may be available. Don't re-enter or edit a synced invoice's lines, tax or total, or change a synced payment by hand. If you void a payment, issue a credit or record a refund in TorqueBench, the QuickBooks record isn't automatically corrected. Have your bookkeeper check both before anything is resent.</li>
+    <li><strong>In QuickBooks:</strong> Match bank-feed deposits to the right existing records and reconcile against the bank statement. Don't add a deposit as a new sale if it belongs to a sale already recorded. If a deposit covers several payments or is reduced by fees, leave it for the bookkeeper; don't force it to match one payment. Sync doesn't move money, reconcile the bank, or automatically post Square payouts.</li>
+    <li><strong>If an item is held:</strong> Check <strong>Sync activity</strong> for <strong>Needs review</strong> each day and before reconciling. Read the reason. <strong>Link</strong> only an exact existing QuickBooks record. Use <strong>Retry</strong> only if offered and after checking the reason and whether the record already exists. If you can't tell what posted, stop and ask your bookkeeper or support. <strong>Disconnect QuickBooks</strong> ends the connection; it doesn't erase records already sent.</li>
+  </ul>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+<section class="chapter" id="help" aria-labelledby="help-title" tabindex="-1">
+  <h2 id="help-title">Get help</h2>
+  <p>Choose <strong>help</strong> in the app header to open <strong>Contact support</strong>. Describe what you were trying to do, add the ticket number if there is one, and choose <strong>Send to support</strong>. Leave out card numbers and passwords. If you're missing a button, include your shop, your role and the ticket status. If you're following this guide, include the version at the top so support can tell which steps you saw.</p>
+  <a class="back" href="#contents">Back to contents</a>
+</section>
+      <p class="sample-note">Screenshots show sample work in the TorqueBench test shop. Your menus and buttons depend on your role and shop settings.</p>
+    </div>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <a class="wordmark" href="/">TORQUE<span>BENCH</span></a>
+    <nav aria-label="Footer">
+      <a href="mailto:hello@gettorquebench.com">hello@gettorquebench.com</a> ·
+      <a href="/guide/" aria-current="page">User guide</a> ·
+      <a href="/updates/">Updates</a> ·
+      <a href="https://torquebench.app/">Shop login</a> ·
+      <a href="/#walkthrough">Pricing</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
